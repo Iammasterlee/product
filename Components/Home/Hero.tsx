@@ -46,7 +46,7 @@ const Hero = () => {
          data-aos="zoom-in"
          data-aos-delay="150"
         className='mx-auto hidden xl:block'>
-          <Image src={"/heady.jfif"} alt='image' width={300} height={300} />
+          <Image src={"/heady.jpg"} alt='image' width={300} height={300} />
         </div>
 
 

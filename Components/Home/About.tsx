@@ -65,7 +65,7 @@ const About = ({imageOrder, linkText, textOrder, title}:Props) => {
          
          data-aos-anchor-placement="top-center"
 className={`${imageOrder}`}>
-    <Image src="/heady.jfif" alt='image' width={380} height={380} />
+    <Image src="/heady.jpg" alt='image' width={380} height={380} />
 </div>
 
 
