@@ -36,7 +36,7 @@ const featureData=[
     icon:<IoAppsOutline  className='w-12 h-12 text-pink-600 mx-auto' />
   },
 ]
-
+ 
 const Features = () => {
   return (
     <div className='pt-16 pb-16 '

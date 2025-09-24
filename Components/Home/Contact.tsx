@@ -3,7 +3,7 @@ import { FaPaperPlane } from 'react-icons/fa'
 
 const Contact = () => {
   return (
-    <div className='pt-16 pb-16 '>
+    <div className='pt-16 pb-16 mx-8'>
       <h1 className='text-2xl sm:text-3xl text-center text-gray-800 dark:text-white font-bold'>Get In Touch</h1>
       <span className='block w-16 h-1 bg-pink-600 mx-auto mt-3'></span>
       <p className='text-center text-sm sm:text-base text-gray-700 dark:text-gray-200 mt-4'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia ab molestias nesciunt.</p>
